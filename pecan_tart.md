@@ -28,3 +28,4 @@ big hit with the family
 - a tiny bit of filling (pecans + syrup) left over, bc otherwise it would overflow. maybe try to keep the tart edges taller next time?
 - use a little extra salt
 - imo needs a lot of whipped cream, bc otherwise would be too heavy
+- maybe trying baking it in the raw tart dough next time
