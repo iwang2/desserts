@@ -38,7 +38,7 @@ not a hit with my parents, but Pamela's grandpa loves them
 3. Whisk gently until smooth.
 4. Transfer to refrigerator, stirring occasionally until thick (at least 45 minutes).
 
-### Sandwhich
+### Sandwich
 1. Match the shells into pairs of the same size
 2. Pipe ganache onto shells and sandwich to press the filling to the sides
 3. Refrigerate at least 24 hours
