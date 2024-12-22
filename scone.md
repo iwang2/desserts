@@ -7,7 +7,7 @@
 - 2 cups AP flour
 - 1/2 cup granulated sugar
 - 1/2 tsp salt
-- 2.5 tsp baking powder (maybe try 2 tsp instead)
+- 2 tsp baking powder
 - 1/2 cup (1 stick) unsalted frozen butter
 - 1/2 cup heavy cream or buttermilk (+2 tbsp for brushing)
 - 1 large egg
@@ -26,4 +26,6 @@
 8. Bake for 18-26 minutes at 400 F.
 
 ## Notes
-- 
+- Reduced baking powder from 2.5 -> 2 tsp
+- Try grating butter using the smaller side next time
+- If making a batter with less crushable mix ins, try folding and layering dough (this probably could use the larger grated pieces)
