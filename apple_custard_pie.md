@@ -2,14 +2,16 @@
 
 ## References
 - [HidaMari](https://www.youtube.com/watch?v=02F-ge61dy8&t=623s)
+- claire's pie crust
 
 ## Ingredients
 
 ### Crust
-- 3 3/4 cups flour
+- 2.5 sticks butter
+- 3 cups AP flour
 - 2 tbsp sugar
-- 1.5 tsp salt
-- 3 sticks butter
+- 1.5 tsp kosher salt
+- 10 tbsp ice water (1/2 cup + 2 tbsp)
 
 ### Custard
 - 620g milk
@@ -26,6 +28,16 @@
 - 60g unsalted butter
 
 ## Steps
+
+### Crust
+1. Cut butter into thin slices and refrigerate.
+2. Whisk together flour, sugar, and salt.
+3. Toss in butter slices and smash with fingers.
+4. Slowly drizzle in ice water, tossing with a fork to incorporate.
+5. Knead together until a dough forms, adding more ice water as necessary.
+6. Pat into rectangle and refrigerate for 2 hours.
+7. Fold the dough to form more layers.
+8. Refrigerate for at least 30 minutes (up to 3 days).
 
 ### Caramelized apples
 1. Peel and cut apples into slices.
