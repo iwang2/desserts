@@ -59,4 +59,6 @@ not a hit with my parents, but Pamela's grandpa loves them
 3. Refrigerate at least 24 hours
 
 ## Notes
-- meringue needs to be VERY stiff peaks
+- meringue needs to be VERY stiff peaks - **IT TAKES LONGER THAN YOU THINK. IF YOU THINK IT DOESN'T LOOK STIFF ENOUGH, YOU'RE RIGHT GODAMMIT**
+- let them dry for longer next time, 40 minutes was not enough...
+- don't make these on 3 hours of sleep and a time crunch...
