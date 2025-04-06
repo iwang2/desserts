@@ -12,7 +12,7 @@
 - 1/2 cup heavy cream or buttermilk (+2 tbsp for brushing)
 - 1 large egg
 - 1.5 tsp vanilla extract
-- 1-1.5 cup add ins (1 cup blueberries + white chocolate)
+- 1-1.5 cup add ins (domed 1/2 cup blueberries + 1 bar white chocolate)
 - coarse sugar for topping
 
 ## Steps
@@ -27,5 +27,6 @@
 
 ## Notes
 - Reduced baking powder from 2.5 -> 2 tsp
-- Try grating butter using the smaller side next time
-- If making a batter with less crushable mix ins, try folding and layering dough (this probably could use the larger grated pieces)
+- No need to grate in the butter, just slice into thin pieces and mash in with fingers
+- If making a batter with less crushable mix ins, try folding and layering dough (this probably could use the larger butter pieces)
+- pick the smaller blueberries to mix in so they don't get crushed as easily

@@ -57,7 +57,7 @@
 ### Assembly
 1. Pie dough -> custard -> layer apples on top.
 2. Top with pie crust and brush with egg wash.
-3. Bake in 400 degree oven for 20 minutes, then lower to 350 for 20-25 minutes (potentially longer bc this pie is 2x bigger than HidaMari's).
+3. Bake in 400 degree oven for 20 minutes, then lower to 350 for an hour?
 
 ## Notes
-- 
+- takes a million years to bake
