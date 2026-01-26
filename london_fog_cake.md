@@ -41,7 +41,7 @@ Consider reducing sugar / amount here
 3. Separately, cream together softened butter and granulated sugar.
 4. Add in eggs and vanilla, mixing until pale in color and smooth (~1 min).
 5. Slowly fold in buttermilk and dry ingredients.
-6. Bake in 9x9 pan at 350 F for 38-44 minutes.
+6. Bake in 9x9 pan lined with parchment paper at 350 F for 38-44 minutes.
 7. Let cool in pan for 30 minutes, then on a rack until completely cool.
 
 ### Milk Soak
@@ -61,4 +61,7 @@ Consider reducing sugar / amount here
 4. Allow to come to room temp before serving
 
 ## Notes
-- 
+- the cake is VERY perfumed, can definitely reduce the amount of tea and lavender
+- when baking the cake push down the middle of the batter so that it bakes flat instead of forming a dome
+- double the milk soak - the cake is very dry
+- maybe consider making it layered? cut the cake in half and frost that way
