@@ -50,4 +50,5 @@
 3. Mix in vanilla extract (maybe paste instead), salt, and powdered sugar. Beat on medium high ontil light, thick, and smooth.
 
 ## Notes
-- 
+- pretty good, but grating the carrots is way too much work
+- not a huge fan of the pecan bits, look into omitting next time (will I need to add more flour to compensate?)
